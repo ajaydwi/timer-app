@@ -1,0 +1,137 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+}
+
+.dark {
+  background-color: oklch(14.5% 0 0);
+  color: oklch(98.5% 0 0);
+}
+
+.uiMode {
+  /* border: 1px solid red; */
+  align-self: flex-end;
+}
+.uiMode > div {
+  /* border: 1px solid red; */
+}
+
+.icon {
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+.mainContainer {
+  /* border: 1px solid red; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.leftBtn {
+  padding: 15px 12px;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 2px;
+  border-radius: 7px;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  cursor: pointer;
+  background-color: oklch(62.7% 0.194 149.214);
+}
+.leftBtn:hover {
+  background-color: oklch(52.7% 0.154 150.069);
+}
+.leftBtn span {
+  margin-left: 7px;
+}
+
+.rightBtn {
+  background-color: oklch(57.7% 0.245 27.325);
+  padding: 15px 12px;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 2px;
+  border-radius: 7px;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  color: white;
+}
+
+.rightBtn span {
+  margin-left: 7px;
+}
+.rightBtn:hover {
+  background-color: oklch(50.5% 0.213 27.518);
+}
+
+.setTimerContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+  margin-top: 10px;
+  color: oklch(55.6% 0 0);
+  text-align: center;
+}
+
+.editTimer {
+  /* border: 1px solid green; */
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+}
+.setBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 13px;
+}
+input {
+  width: 80%;
+  margin-top: 8px;
+  border-radius: 10px;
+  text-align: center;
+  padding: 18px 10px;
+  border: 2px solid gainsboro;
+}
+input:focus {
+  border-color: #949494;
+  box-shadow: 0 0 5px rgba(121, 121, 121, 0.5);
+  outline: none; /* Remove the default browser outline */
+}
+
+.container {
+}
+
+.heading {
+  font-size: 71px;
+  margin: 27px;
+}
+
+h1 span {
+  margin: 3px;
+}
+
+.inputDark {
+  color: white;
+  background-color: color-mix(in oklab, var(--input) 30%, transparent);
+  border: 2px solid oklch(26.9% 0 0);
+}
